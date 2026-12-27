@@ -201,6 +201,7 @@ a skill. Inclusion is not a security audit. Use **Cmd+F** or **Ctrl+F** to searc
 | [build-with-better-design](https://github.com/better-designs/better-design-plugin/tree/main/skills/build-with-better-design) | Select and install a design system through the Better Design MCP service. |
 | [building-blog](https://github.com/BuildShipGrowRepeat/nextjs-sanity-blog-skill/tree/main/skills/building-blog) | Add a Next.js and Sanity blog with project discovery, an implementation plan, and SEO guidance. |
 | [cascade](https://github.com/twitchedd/cascade-skill/tree/main/skills/cascade) | Animate Unity UI Toolkit elements with the Cascade library: tweens in free Cascade Lite; springs, stagger and screen transitions need Cascade Pro. |
+| [check-3d-print](https://github.com/MarceloFarrMintii/makio-plugin/tree/main/skills/check-3d-print) | Design a part for FDM 3D printing and check its STL offline: wall thickness, holes, loose shells and overhangs. |
 | [clone-team](https://github.com/Varalix-Digitech-Solutions/clone-team/tree/main/skills/clone-team) | Rebuild website interfaces with an agent team, visual checks, and architecture notes. |
 | [cohesivity](https://github.com/cohesivity-org/cohesivity-plugin/tree/main/packages/claude/skills/cohesivity) | Provision and manage application backend services through Cohesivity APIs and MCP. |
 | [deacon-install](https://github.com/heydeacon/skills/tree/main/skills/deacon-install) | Add the Deacon AI support widget to a site or app, pass in the signed-in user, and check a live page loads it. |
